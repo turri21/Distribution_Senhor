@@ -42,6 +42,7 @@ NeoGeo_Senhor_20260514.rbf
 NES_Senhor_20260510.rbf
 NGPC_Senhor_20260902.rbf
 Odyssey2_Senhor_20260121.rbf
+PC-FX_Senhor_20261127.rbf
 PCFX_Senhor_20261018.rbf
 Pippin_Senhor_20261122.rbf
 PocketChallengeV2_Senhor_20260226.mgl
