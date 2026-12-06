@@ -120,7 +120,7 @@ TOWNS_Senhor_20260209.rbf
 TRS-80_Senhor_20251213.rbf
 TSConf_Senhor_20261016.rbf
 TVC_Senhor_20260811.rbf
-TatungEinstein_Senhor_20260114.rbf
+TatungEinstein_Senhor_20261206.rbf
 TeleStrat_Senhor_20251212.rbf
 Ti994a_Senhor_20251214.rbf
 TomyTutor_Senhor_20251216.rbf
