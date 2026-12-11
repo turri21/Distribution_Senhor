@@ -68,6 +68,7 @@ MacQuadra800_Senhor_20261005.rbf
 MacSE30_Senhor_20261127.rbf
 mc-2g-1024_Senhor_20251212.rbf
 MC1201_Senhor_20231213.rbf
+MEGA65_Senhor_20261211.rbf
 microbee_Senhor_20260806.rbf
 Microtan65_Senhor_20261111.rbf
 Minimig_Senhor_20261205.rbf
