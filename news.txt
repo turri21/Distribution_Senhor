@@ -4,8 +4,8 @@
 [TITLE]Cores[/TITLE]
 [INFO]New Cores: PC-FX_Senhor_20261127.rbf, Dec_Vax_Senhor_20261127.rbf[/INFO]
 [INFO]New Cores: SC3000_Senhor_20261127.rbf, PC8001_Senhor_20261125.rbf[/INFO]
+[INFO]Updates: Apple-II_Senhor_20261211.rbf[/INFO]
 [INFO]Updates: C64_Senhor_20261211.rbf, CDi_Senhor_20261208.rbf[/INFO]
 [INFO]Updates: PSX_Senhor_20261207.rbf, TatungEinstein_Senhor_20261206.rbf[/INFO]
 [INFO]Updates: Odyssey2_Senhor_20261206.rbf, Minimig_Senhor_20261205.rbf[/INFO]
-[INFO]Updates: ZX-Spectrum_Senhor_20261203.rbf, MacSE30_Senhor_20261127.rbf[/INFO]
-[INFO]Updates: TerraCrestaMD_Senhor_20261126.rbf, PC88_Senhor_20261126.rbf[/INFO]
+
