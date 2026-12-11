@@ -2,6 +2,7 @@
 [INFO]New update_senhor.sh script v1.99[/INFO]
 [INFO]New MiSTer binary - 11/12/2026[/INFO]
 [TITLE]Cores[/TITLE]
+[INFO]New Cores: MEGA65_Senhor_20261211.rbf[/INFO]
 [INFO]New Cores: PC-FX_Senhor_20261127.rbf, Dec_Vax_Senhor_20261127.rbf[/INFO]
 [INFO]New Cores: SC3000_Senhor_20261127.rbf, PC8001_Senhor_20261125.rbf[/INFO]
 [INFO]Updates: PC6001_Senhor_20261211.rbf, Apple-II_Senhor_20261211.rbf[/INFO]
