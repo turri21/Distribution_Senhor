@@ -53,6 +53,7 @@ IBMRS6K7248_Senhor_20261109.rbf
 IBMRS6K7248-90MHz_Senhor_20261110.rbf
 Interact_Senhor_20251215.rbf
 IQ151_Senhor_20261031.rbf
+IRIS4D_Senhor_20261218.rbf
 JR100_Senhor_20260725.rbf
 Jupiter_Senhor_20251214.rbf
 LM80C_Senhor_20250612.rbf
