@@ -107,6 +107,7 @@ SGIIndy_Senhor_20261117.rbf
 SharpMZ_Senhor_20261104.rbf
 SharpMZ2500_Senhor_20261105.rbf
 Sharpx1_Senhor_20261104.rbf
+SkinkMax_Senhor_20261224.rbf
 SonySMC777_Senhor_20261105.rbf
 Sorcerer_Senhor_20251214.rbf
 SordM5_Senhor_20260110.rbf
