@@ -64,7 +64,7 @@ MacColorClassic_Senhor_20261018.rbf
 MacIIci_Senhor_20261124.rbf
 MacIIcx_Senhor_20261116.rbf
 MacLC_Senhor_20260916.rbf
-MacPlus_Senhor_20261026.rbf
+MacPlus_Senhor_20261225.rbf
 MacQuadra800_Senhor_20261005.rbf
 MacSE30_Senhor_20261127.rbf
 mc-2g-1024_Senhor_20251212.rbf
