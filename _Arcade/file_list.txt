@@ -95,6 +95,7 @@ Boogie Wings (Euro v1.5, 92.12.07).mra|4aac42a3e18a6ad4d98b20e9b513da7f|3586
 Boot Hill.mra|bb7e48529c7c5d9e18894bca7f276360|504387
 Bosconian - Star Destroyer (new version).mra|d402ba70891cf5aecb8406034bbdc4bb|3425
 Botanic (English, Spanish, Set 1).mra|dc3b6b54baf20e3f80701729bc367417|2121
+Boxing Bugs.mra|a8ff0a46f67e8fcda6f36ba31242d9e6|1659
 Bradley Trainer.mra|5527a712cf8d3ce13ca12687cf18b32f|1704
 Brain.mra|a91cb587e7205b66b73474f422cbb680|2224
 Break Thru (World).mra|42bb51e104006ef97f7c24584222b38d|45928
