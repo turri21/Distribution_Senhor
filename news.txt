@@ -2,6 +2,7 @@
 [INFO]New update_senhor.sh script v1.99[/INFO]
 [INFO]New MiSTer binary - 25/12/2026[/INFO]
 [TITLE]Cores[/TITLE]
+[INFO]New Cores: MacPPC7300_Senhor_20261221.rbf[/INFO]
 [INFO]New Cores: TaitoZ_Senhor_20261225.rbf, CineColor_Senhor_20261223.rbf[/INFO]
 [INFO]New Cores: SkinkMax_Senhor_20261224.rbf, IRIS4D_Senhor_20261218.rbf[/INFO]
 [INFO]New Cores: NGage_Senhor_20261222.rbf, MEGA65_Senhor_20261211.rbf[/INFO]
