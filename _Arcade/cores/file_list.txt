@@ -42,6 +42,7 @@ Centipede_Senhor_20250123.rbf
 Chameleon_Senhor_20260126.rbf
 ChampionBaseball_Senhor_20260930.rbf
 ChinaGate_Senhor_20260507.rbf
+CineColor_Senhor_20261223.rbf
 CityConnection_Senhor_20260504.rbf
 ComputerSpace_Senhor_20260126.rbf
 CongoBongo_Senhor_20260126.rbf
