@@ -72,7 +72,7 @@ MC1201_Senhor_20231213.rbf
 MEGA65_Senhor_20261211.rbf
 microbee_Senhor_20260806.rbf
 Microtan65_Senhor_20261111.rbf
-Minimig_Senhor_20261215.rbf
+Minimig_Senhor_20261225.rbf
 mo_Senhor_20261106.rbf
 MSX1-MSX2_Senhor_20250509.rbf
 MSX_Senhor_20261123.rbf
