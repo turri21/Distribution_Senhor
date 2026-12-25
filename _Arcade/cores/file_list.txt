@@ -293,6 +293,7 @@ SuprLoco_Senhor_20260206.rbf
 TaitoAsuka_Senhor_20260924.rbf
 TaitoF2_Senhor_20260210.rbf
 TaitoSJ_Senhor_20260117.rbf
+TaitoZ_Senhor_20261225.rbf
 TankBattalion_Senhor_20261006.rbf
 Tank_Senhor_20261010.rbf
 TattooAssassins_Senhor_20261108.rbf
