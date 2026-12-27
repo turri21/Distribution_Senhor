@@ -50,7 +50,7 @@ Playdia_Senhor_20261213.rbf
 PocketChallengeV2_Senhor_20260226.mgl
 Pokemon_Mini_Senhor_20260403.rbf
 PSX-2xCPU_Senhor_20250908.rbf
-PSX_Senhor_20261207.rbf
+PSX_Senhor_20261227.rbf
 S32X_Senhor_20261021.rbf
 SCV_Senhor_20250908.rbf
 Saturn_Senhor_20261101.rbf
