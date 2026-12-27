@@ -67,7 +67,7 @@ MacLC_Senhor_20260916.rbf
 MacPlus_Senhor_20261225.rbf
 MacPPC7300_Senhor_20261221.rbf
 MacQuadra800_Senhor_20261005.rbf
-MacSE30_Senhor_20261127.rbf
+MacSE30_Senhor_20261226.rbf
 mc-2g-1024_Senhor_20251212.rbf
 MC1201_Senhor_20231213.rbf
 MEGA65_Senhor_20261211.rbf
