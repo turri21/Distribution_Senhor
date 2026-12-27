@@ -8,7 +8,7 @@
 [INFO]New Cores: NGage_Senhor_20261222.rbf, MEGA65_Senhor_20261211.rbf[/INFO]
 [INFO]New Cores: PC-FX_Senhor_20261127.rbf, Dec_Vax_Senhor_20261127.rbf[/INFO]
 [INFO]New Cores: SC3000_Senhor_20261127.rbf, PC8001_Senhor_20261125.rbf[/INFO]
-[INFO]Updates: MacSE30_Senhor_20261226.rbf[/INFO]
+[INFO]Updates: PSX_Senhor_20261227.rbf, MacSE30_Senhor_20261226.rbf[/INFO]
 [INFO]Updates: MacIIci_Senhor_20261226.rbf, MacIIcx_Senhor_20261226.rbf[/INFO]
 [INFO]Updates: MacPlus_Senhor_20261225.rbf, Minimig_Senhor_20261225.rbf[/INFO]
 [INFO]Updates: Apple-II_Senhor_20261222.rbf, Atari800_Senhor_20261225.rbf[/INFO]
