@@ -60,6 +60,7 @@ Batman.mra|9cae4a9d569817ec9505ce819c20111c|3539
 Batsugun.mra|2675c2e0104ed1192e531533bddb36fb|2257
 Battle Arena Toshinden 2 (USA).mra|4c282eb13362f836faeb8d0bb5ab4b52|2338
 Battle Bakraid - Unlimited Version (USA) (Tue Jun 8 1999) [MD].mra|1ad50b559f6a9fefe1de93c77c0b7ee9|4956
+Battle Cruiser M-12.mra|ee22a4fd0e13efb1b6e62079cbc07c03|3028
 Battle Garegga (Europe - USA - Japan - Asia) (Sat Feb 3 1996) [MD].mra|2f20fef831631e83e76faf0cd81c1aea|4079
 Battle K-Road.mra|bd1e7a8cb045d04c29e8f1576a7b0d9f|2674
 Battle of Atlantis.mra|0a1383a945d7edce8c9f05e180f84c17|2816
@@ -122,6 +123,7 @@ Chameleon.mra|e4410d2f4057ce065436a7e9de5aa06a|2572
 Champion Base Ball Part-2.mra|963c06f936b6499c6d65c0ec4d800d06|3518
 Champion Base Ball.mra|20fd229c94ab703b940069a489eefa2a|3271
 Championship Sprint (rev 3).mra|180769fe5058fb6b313d7d66c0fed31f|4637
+Changes.mra|ac6ccb6ce6fa57926c67e98ed58a8e86|2787
 Charlie Ninja.mra|4e9fe34da41a005675dff9b553d71411|3459
 China Gate (US).mra|7e23415f53f3b83713d7ceff23563ee6|4083
 Choplifter (unprotected).mra|086bb65a270cfac61e1fe8ef6b5702e5|2370
@@ -180,7 +182,7 @@ Do! Run Run.mra|7588749da69d0351e288df3808f09106|2211
 DoDonPachi (World, 1997 25 Master Ver.).mra|6fe472f1619d62af13bc6cc5e573a5a7|1670
 DoDonPachi II - Bee Storm (World, ver. 102).mra|137aa6031b7fd9ea32acf3b73c51653b|2050
 DoDonPachi III (World, 2002.05.15 Master Ver).mra|e44251b61b49c6a981a4c254aebb536f|4018
-Dog Fight.mra|5ce9c06b4bac12a64cd60cea25be6c86|2722
+Dog Fight.mra|172634d9cf344bee028c541be453d6b4|3346
 Dolmen.mra|6b61121f5d586ae340c968325410294a|4186
 Domino Man.mra|5bf14e3485f4aba90dee925acccfbe39|2225
 Dominos.mra|060678a56697adc99a47a8e4d122fefa|1310
@@ -214,6 +216,7 @@ empirecity.mra|65861662fe46c89e1cb5af53d1cd65c3|11125
 Escape from the Planet of the Robot Monsters (set 1).mra|24a1e0f71670dd094c219056df917c58|6442
 ESP Ra.De. (World 1998 422 International Ver).mra|5fe6dc199b7cb344966a540a749f76e4|1743
 Espgaluda (2003.10.15 Master Ver).mra|d7d5a49d04f7f03c5099c13a69078952|3934
+Espial.mra|b190755053b6bfb7aac99628f20b96b8|3005
 Euro Champ '92 (World).mra|34455673572f86b62b472b8103e1cd90|2410
 Evil Night (ver UBA).mra|04216ea7130a46461dc463f37a3adf60|2261
 Exciting Soccer II.mra|7e3a3096f6ac246bb115fd09ab196c0c|4141
@@ -243,6 +246,7 @@ Football Champ - Euro Football Champ (World).mra|77b217e21aab484a0f56231016c1723
 Freeze.mra|a57442257e3d08a4bbde470c7bcb49d1|1895
 Frenzy (Rev RA1).mra|af4efe2e76811d8a492cfa7d47a7d1a4|4790
 Frogger (Konami Bugfixed).mra|9fe96fa744e60cabd99a1cf4da34875f|8095
+Funky Bee.mra|bc4e66c93046250bef2fb17af53b9300|2524
 Funky Fish.mra|042b70af527f90d05a0f90f63859a9b4|2633
 Future Spy (315-5061).mra|7098f9aa6807cec7c431d60d0adf31e4|2403723
 Gaia Crusaders.mra|f35cfb03eb3ac1f6e2b4495ea12b1482|2084
@@ -312,8 +316,10 @@ Hellfire (2P Set).mra|0e78f467496511f99ffa0c4a31e6121f|2544
 Hi Pai Paradise 2.mra|5d99c484d9b7d48421249be31732ac95|2044
 Hi Pai Paradise.mra|6d02dee549662045034aa82ef696ff24|1974
 High Way Race.mra|a58692f46ebaf12f38e949c35d51e6f8|2346
+Hoccer.mra|9ddb56ea7a7d99ad0420cbb5dbdd6ff9|2582
 Holosseum.mra|9271f51db80832848aa52cfae4893f40|3516
 Hook (World).mra|aeeb4e70d10bafa5c0af310876deb46c|6141
+Hopper Robo.mra|c39b2fe1cd373a7954df415544252d0c|2931
 Horizon (Irem).mra|9f57f15bc1642a0db7ad36859ef5a0ac|4869
 Hot Memory (V1.2, Germany).mra|9961669b4c1856d6dadbdac50b11eca1|3412
 Hotdog Storm (Korea).mra|028e36b69371bce1834ed02df008356b|1589
@@ -411,6 +417,7 @@ Many Block.mra|cd8663f5dba97d17b0ea90c5fe522182|4096
 Mappy (US).mra|9d060fa681ee87de8c4e639e97042307|1995
 Marble Madness (set 5 - LSI).mra|b374dfd10bc058a6d3a33fe2ecdcd5de|6633
 Marble Madness II (prototype).mra|c43056632f9f843cd487dd7238519927|1800
+Marine Boy.mra|17ed30bfa8fc22fb03f950046cc270d1|2608
 Mario Bros. (US, Rev G).mra|e951de1ac2e85ac9298736c2c96be520|39216
 Mars.mra|ba6f72b0bca4c0a6a5c0c8cbb813de83|2442
 Martial Masters (ver. 104, 102, 102US).mra|237ab442da7c6a4789b9930199d3ee03|2472
@@ -427,7 +434,7 @@ Mighty Monkey (Scramble Hardware) [bl].mra|726ef44b00b88ca5773db278d9370490|2073
 Minefield.mra|370807c2761c24103cc568c3e8edf4e0|2341
 Missile Command (rev 3).mra|baf1444e052dee135c52360814455258|1369
 Mister Viking (315-5041).mra|3b09903a026920eaa439c8788cedf578|2975
-Mogu Chan.mra|97bbc7ef32dd06af0fe2d812887fdf49|2389
+Mogu Chan.mra|c78902e5e8525491405b700c29eb377d|2710
 Moon Cresta (Galaxian Hardware) [bl].mra|8fe00cb004e36a24a6bccb288c3bfdd2|2016
 Moon Patrol.mra|732b5ea1cac156035d4ee61b9286ee6f|1691
 Moon Quasar.mra|50a7f5b36d22a370eec34e19cf260588|1789
@@ -455,6 +462,7 @@ Naughty Boy (Jaleco).mra|5ed3acb46a1a10f38fb9336f644cd7c4|1691
 NBA Jam (rev 3.01 4-07-93).mra|ec508ef204a5477575a03f24f131d511|6404
 NBA Jam Tournament Edition (rev 4.0 3-23-94).mra|9f20bbe5ff3df3c24ca5abd7ae59e114|6721
 Nemesis (ROM Version).mra|1f45ecd32a440b0f0bfaa74d973c68ed|5314
+Net Wars.mra|c133747e3c49806aa2de84d79d0d9162|3085
 New Rally-X.mra|ddfe52bc25d11ae34b82a0b3e7674239|36540
 Nibbler (Set 9).mra|ff062e0c69057297875a09673289564d|4031
 Night Slashers (Korea Rev 1.3, DE-0397-0 PCB).mra|03abbc4ac47c1acb288ab6ecd9e07a1d|4388
@@ -509,7 +517,7 @@ Pipi & Bibis - Whoopee!! (Z80 sound cpu, set 1).mra|c6a9273bf01565e693b249f09772
 Pirate Pete.mra|122dc2db035ce1f810410a3542e7e924|2797
 Pisces.mra|7d45bd3a7b46a50141668188205c547d|2117
 Pitfall II.mra|53dcaa410a21a930beca5c487e8f9bc7|2950
-Planet Probe.mra|ddffcb40257946d07da7b3c0712ae87f|2942
+Planet Probe.mra|487f59f33defd987b8976c1a7b9ace58|3569
 Plasma Sword - Nightmare of Bilstein (USA).mra|6e0d5ed6ffb5673dd24f990435c8bc7b|1858
 Playball (Prototype).mra|d88e51804f8c190d556c5dc95e084c83|4180
 Pleiads (Tehkan).mra|69148ef2a1b79b90d86e3af6f34a3843|1628
@@ -628,6 +636,7 @@ Silver Land.mra|42876ec7e25ec84cc7596020e0b5a413|1665
 Sinistar.mra|d053325e72d2b534b3a0f155559c929a|4421
 SkullXBones.mra|0ed434d34c78e8bb192b0f9b87dd2449|10123
 Sky Adventure (World).mra|55c310f9d9192a3eb10c534532647ec0|2386
+Sky Lancer.mra|1564d29589650853d9979e3f06ef2539|2418
 Sky Skipper.mra|fd48b0aa21c8ee39eddb8c5dbf384c99|2429
 Sky Smasher.mra|4b54fe7ea2f6fc50b1d06de495705edb|4357
 Sky Soldiers (US).mra|928795019f48d63ccd48217b0dc9cc43|3987
@@ -669,6 +678,7 @@ Spelunker II - 23 no Kagi (JP).mra|e0c4bd97e6cddc2973be8d8328ef2c35|4203
 Spelunker.mra|02d484d8687c893c8fa072ddc84a3c3b|4612
 Spider-Man - The Videogame.mra|04e3b028e01312b71389f7c2265a7758|3985
 Splat!.mra|7ad2d8fbb03e833907a3d434ba2d4253|3998
+Springer.mra|e6cd1b7b5e91018ab1d45dad162d5f17|2922
 Sprint 1.mra|81b0a2b5211a2dfaf245a340a490ea0a|1539
 Sprint 2.mra|ee39cabe4ff66a46661fa87752179fef|1536
 Spy Hunter.mra|dd577ed04f36c13f7635b33a5f520d00|3336
@@ -750,7 +760,7 @@ Tetris.mra|8117bc6985574574aafe2d5eaae9f45c|1256
 TH Strikes Back (Gaelco, V.002).mra|b93d4d6ff5fe3a6530fbbc6ea74d7cdf|3671
 The Adventures of Robby Roto!.mra|ae1a755d1a1121270a3bfafbc91187e2|2442
 The Battle-Road.mra|ed0693a3ae40dbdbe6babd38b1052403|6582
-The Bounty.mra|797323477b27c293426abadda961d29f|2735
+The Bounty.mra|95b95736a5f8f5ad699100aee9f1744d|3173
 The End.mra|247f1723c5465b71355b39d51d8444a0|2703
 The Gladiator (ver. 107).mra|a3380672b7842c9df5b2224ad1f42d2d|3740
 The Glob (Pac-Man Hardware).mra|e8ea01364aa3f628188a870f7ce8d648|2286
@@ -761,7 +771,7 @@ The Lord of King (Japan).mra|80632a4f970bba7a91d102df727ba36b|3714
 The Next Space (Japan).mra|306cc33cdb932f87afb77ab31a206e10|2494
 The Ninja Kids (World).mra|4247c4cd10c2bad613248f1104b3261e|2353
 The Ninja Warriors (World).mra|7cd9b04b1eed2cdeba7f009296257ca1|3328
-The Percussor.mra|52f0f6ccc12653adabae72b2d5de200c|2897
+The Percussor.mra|81defffea3cb4feca0e0fd4860982346|3157
 The Tower of Druaga.mra|a2efee884695b71252b0e8304d4b791f|1938
 Thunder Blade (upright).mra|91506103649a799422b697f6a977baf7|4125
 Thunder Dragon (8th Jan. 1992, unprotected).mra|bb1e37a3b1a15768a5f1bff8de62df49|4618
@@ -821,7 +831,7 @@ V'Ball (US).mra|98343be6c1c75616276234b7c360f87d|2278
 Van-Van Car.mra|a7e6d131d1ef4f7a8d51ef8517322f04|2472
 Vandyke (Japan).mra|beea4bbf42d2be5822326fe099250d75|4868
 Vanguard.mra|d68be44da74771f01bbf3fb93a33fe38|2194
-Vastar.mra|64c5e6fcabefd0006f393b0538102edc|3144
+Vastar.mra|8e0d4f3805a4f16603057ca506bcea3c|3479
 Venture Revision 5.mra|9f4fa6f2c4218d0624d625a9d35303ad|1774
 Versus Net Soccer (ver EAD).mra|3eb0812ec91ea3bf1c5e98e22f9e75dd|3379
 Victory (Exidy).mra|be4d92f6cc065e2c87e841dfe11267c7|2265
@@ -833,6 +843,7 @@ Vindicators.mra|f6ecb5914ca0d87664eeca716591f7e9|6377
 Vivid Dolls.mra|605342787be482cdcf7c1140210f799b|1519
 Vortex.mra|e96fe836228e8aefc3d68fd2bd0271bd|1549
 Wacko.mra|ccce6b2fdf2c6c5a8a055b33677848ec|2163
+Wanted (Sigma).mra|5f6e0f3aece9f5b746e742e312354191|3328
 War of the Bugs.mra|0ebd70569e6596b74b63582b0cc1eeda|2157
 War of the Worlds.mra|71fdbe615b1a126134fa387e25d5f3e0|7198911
 Warrior.mra|7c2d6bfcb96731f67d9f83232ad6e1df|12445613
@@ -861,6 +872,6 @@ Zaxxon (Set 1, Rev D).mra|3669e5d3af38514213afac5744025f19|2403682
 Zektor (revision B).mra|3b354599a28520dafce2379150613137|3696
 Zero Wing (2P Set).mra|3d733134fbc4387206cea10c5462f3ca|2711
 Zig Zag (Dig Dug Conversion) [bl].mra|6a74f5e641847abedb67ae72fbfc5833|1275
-Zodiack.mra|8002a4e284fdd970abd512086f9dfbdf|2339
+Zodiack.mra|be631556055868ba1de3709e56886c91|2959
 Zoo Keeper.mra|2a4a10df7b99e639c45f186c3cb0dddc|3342
 Zzyzzyxx (set 1).mra|08c8c0df7045e93094de7ceeeb3100fb|1865
