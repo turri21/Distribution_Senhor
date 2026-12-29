@@ -63,6 +63,7 @@ M20_Senhor_20261119.rbf
 MacColorClassic_Senhor_20261018.rbf
 MacIIci_Senhor_20261226.rbf
 MacIIcx_Senhor_20261226.rbf
+MacIIsi_Senhor_20261228.rbf
 MacLC_Senhor_20260916.rbf
 MacPlus_Senhor_20261225.rbf
 MacPPC7300_Senhor_20261221.rbf
