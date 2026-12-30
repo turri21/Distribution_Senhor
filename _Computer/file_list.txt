@@ -97,6 +97,7 @@ PCXT_Senhor_20260331.rbf
 PCjr_Senhor_20260321.rbf
 PDP1_Senhor_20250528.rbf
 pdp2011_Senhor_20221207.rbf
+PentiumPC_Senhor_20261229.rbf
 PET2001_Senhor_20260104.rbf
 PETUniversal_Senhor_20260913.rbf
 PMD85_Senhor_20251225.rbf
