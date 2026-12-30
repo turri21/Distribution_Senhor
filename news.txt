@@ -1,6 +1,6 @@
 [TITLE]Important Updates[/TITLE]
 [INFO]New update_senhor.sh script v1.99[/INFO]
-[INFO]New MiSTer binary - 25/12/2026[/INFO]
+[INFO]New MiSTer binary - 30/12/2026[/INFO]
 [TITLE]Cores[/TITLE]
 [INFO]New Cores: NDS_Senhor_20261230.rbf[/INFO]
 [INFO]New Cores: PentiumPC_Senhor_20261229.rbf, MacIIsi_Senhor_20261228.rbf[/INFO]
